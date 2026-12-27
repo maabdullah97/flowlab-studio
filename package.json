@@ -1,0 +1,1 @@
+{"name":"flowlab-studio","version":"1.0.0","private":true,"description":"Offline operations simulation and capacity planning","scripts":{"test":"node --test tests/flowlab.test.cjs"},"engines":{"node":">=20"}}
