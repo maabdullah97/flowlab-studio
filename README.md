@@ -2,7 +2,31 @@
 
 A self-contained JavaScript operations simulator and capacity planning application. It models a single FIFO service queue, then compares changes in capacity and service efficiency using reproducible, paired Monte Carlo experiments.
 
-## Run locally
+[![Automated Tests](https://github.com/maabdullah97/flowlab-studio/actions/workflows/test.yml/badge.svg)](https://github.com/maabdullah97/flowlab-studio/actions/workflows/test.yml)
+
+**[Launch FlowLab Studio — Live Demo](https://maabdullah97.github.io/flowlab-studio/)**
+
+## Application Showcase
+
+### Interactive Simulation
+
+![Simulation Dashboard](simulation.webp)
+
+Visualise operational bottlenecks, queue pressure and workforce utilisation.
+
+### Monte Carlo Experiments
+
+![Experiments Dashboard](experiments.webp)
+
+Compare alternative operating scenarios using reproducible statistical experiments.
+
+### Capacity Optimisation
+
+![Capacity Lab](capacity-lab.webp)
+
+Evaluate staffing configurations against service targets and estimated labour costs.
+
+---## Run locally
 
 Open `index.html` in a recent Edge or Chrome browser. No dependencies, account, server or internet connection are required. All scenarios are synthetic. To share a scenario, use **Save scenario** and **Open scenario**.
 
